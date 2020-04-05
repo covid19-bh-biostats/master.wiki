@@ -2,6 +2,8 @@
 
 Details
 
+Results shall be collected in [Task 1: The Results](https://github.com/covid19-bh-biostats/master/wiki/Task-1)
+
 ## Task 2: Blabla
 
 Details
