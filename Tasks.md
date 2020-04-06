@@ -13,10 +13,14 @@ Review of existing assumptions based on case series/retrospective cohort studies
 - Country of data origin
 - Short data description (N cases, sampling method)
 - Publication date
+- Link to publication
 - Average incubation time
 - Average latent period 
 - Average length of hospital stay
 - Average length of ICU stay
+- Average time from the onset of symptoms to admission to hospital
+- Average time from the onset of symptoms to ICU
+- Average time from the onset of symptoms to death
 - Infectious days
 - % Hospitalization
 - % ICU admission
