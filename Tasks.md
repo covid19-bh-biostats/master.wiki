@@ -1,8 +1,8 @@
-## Task 1: Blabla
+## Task 1: Review existing models
 
-Details
+Evaluate the reusability and extendability of already existing SEIR models.
 
-Results shall be collected in [Task 1: The Results](https://github.com/covid19-bh-biostats/master/wiki/Task-1)
+Results here: [Task 1: The Results](https://github.com/covid19-bh-biostats/master/wiki/Task-1)
 
 ## Task 2: Blabla
 
