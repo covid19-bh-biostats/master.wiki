@@ -10,9 +10,9 @@ Review of existing assumptions based on case series/retrospective cohort studies
 
 Results here: [Task 2: The Results](https://github.com/covid19-bh-biostats/master/wiki/Task-2)
 
-## Task 3: Blabla
+## Task 3: First implementation of a "simple" SEIR model
 
-Details
+Results here: [Task 3: List of implementations](https://github.com/covid19-bh-biostats/master/wiki/Task-3-First-implementation-of-a-%22simple%22-SEIR-model)
 
 ## Task 4: Blabla
 
