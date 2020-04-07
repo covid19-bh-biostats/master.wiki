@@ -24,6 +24,6 @@ Summary of data was added under [resources](https://github.com/covid19-bh-biosta
 
 Summary of data was updated 07th of April with articles published until 6th of April under [resources](https://github.com/covid19-bh-biostats/master/tree/master/resources) (file Literature_summary_parameters_04062020.xlsx) 
 
-Summary of most valid assumptions was added under [resources](https://github.com/covid19-bh-biostats/master/tree/master/resources) (file parameters_best_estimates_04062020.xlsx). This could be used as a starting point for our model.
+Summary of most valid assumptions was added under [resources](https://github.com/covid19-bh-biostats/master/tree/master/resources) (file correction_parameters_best_estimates_04062020.xlsx). This could be used as a starting point for our model.
 
 
