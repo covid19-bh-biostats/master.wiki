@@ -12,7 +12,7 @@ Results here: [Task 2: The Results](https://github.com/covid19-bh-biostats/maste
 
 ## Task 3: First implementation of a "simple" SEIR model
 
-Results here: [Task 3: List of implementations](https://github.com/covid19-bh-biostats/master/wiki/Task-3-First-implementation-of-a-%22simple%22-SEIR-model)
+Results here: [Task 3: List of implementations](https://github.com/covid19-bh-biostats/master/wiki/Task-3:-Compartmentalized-SEIR-model-and-Python-software-package)
 
 ## Task 4: Blabla
 
